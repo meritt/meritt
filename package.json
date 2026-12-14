@@ -3,7 +3,8 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "collect": "node src/collect.js"
+    "collect": "node src/collect.js",
+    "render": "node src/render.js"
   },
   "devEngines": {
     "runtime": {

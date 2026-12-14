@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="662" viewBox="0 0 1060 662" role="img" aria-labelledby="title description">
+<title id="title">Alexey Simonenko (@meritt)</title>
+<desc id="description">Name: Alexey Simonenko. Role: 🦄 Principal Tech Leader @ Web 5.0. Focus: Turning strategy into everyday work. Management: Shared goals, freedom in how to reach them. Product: Fewer steps between people and results. Design: Clear interfaces, open to everyone. Engineering: Simple systems on open standards. Marketing: One voice, honest numbers. Education: Practice, feedback, independent thinking. AI: Explicit rules, independent checks, human judgment. Languages: JavaScript, TypeScript, Go, Rust, Python, Swift. Platforms: Node.js, Bun, WebAssembly, Lit, SwiftUI. Databases: PostgreSQL, SQLite, MongoDB, ClickHouse, Redis. Repos: 63. Stars: 550. Commits: 26,731. Followers: 633. Contributed: 46. Changes: +2.27M / -534K. Website: simonenko.xyz. Telegram: @simonenko. Email: alexey@simonenko.dev. About: I lead companies as a whole: product, design, code, marketing and teaching shape each other. I still write code and know what a decision costs.</desc>
+<style>
+text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; white-space: pre; fill: #343331 }
+.art { font-size: 10px; font-weight: 700 }
+.title { font-size: 16px; font-weight: 700 }
+.heading { font-size: 14px; font-weight: 700 }
+.row { font-size: 16px; font-weight: 400 }
+.list { font-size: 14px; font-weight: 400 }
+.frame { fill: #fdfcf8; stroke: #e2e1dd }
+.rule { stroke: #bcbab7; stroke-dasharray: 2 5 }
+.dots { stroke: #bcbab7; stroke-width: 2.5; stroke-linecap: round; stroke-dasharray: 0 9.92 }
+.accent { fill: #007da8 }
+.end { text-anchor: end }
+</style>
+<rect class="frame" x="0.5" y="0.5" width="1059" height="661" rx="14"/>
+<text class="title" x="418" y="38"><tspan class="accent">meritt</tspan>@github</text>
+<path class="rule" d="M556.88 33H1032"/>
+<text class="row accent" x="418" y="76">Name:</text>
+<path class="dots" d="M477.52 75H863.36"/>
+<text class="row end" x="1032" y="76">Alexey Simonenko</text>
+<text class="row accent" x="418" y="98">Role:</text>
+<path class="dots" d="M477.52 97H684.8"/>
+<text class="row end" x="1032" y="98">🦄 Principal Tech Leader @ Web 5.0</text>
+<text class="row accent" x="418" y="120">Focus:</text>
+<path class="dots" d="M487.44 119H674.88"/>
+<text class="row end" x="1032" y="120">Turning strategy into everyday work</text>
+<text class="heading" x="418" y="156">Approach</text>
+<path class="rule" d="M496.12 151H1032"/>
+<text class="row accent" x="418" y="180">Management:</text>
+<path class="dots" d="M537.04 179H605.44"/>
+<text class="row end" x="1032" y="180">Shared goals, freedom in how to reach them</text>
+<text class="row accent" x="418" y="202">Product:</text>
+<path class="dots" d="M507.28 201H645.12"/>
+<text class="row end" x="1032" y="202">Fewer steps between people and results</text>
+<text class="row accent" x="418" y="224">Design:</text>
+<path class="dots" d="M497.36 223H684.8"/>
+<text class="row end" x="1032" y="224">Clear interfaces, open to everyone</text>
+<text class="row accent" x="418" y="246">Engineering:</text>
+<path class="dots" d="M546.96 245H704.64"/>
+<text class="row end" x="1032" y="246">Simple systems on open standards</text>
+<text class="row accent" x="418" y="268">Marketing:</text>
+<path class="dots" d="M527.12 267H774.08"/>
+<text class="row end" x="1032" y="268">One voice, honest numbers</text>
+<text class="row accent" x="418" y="290">Education:</text>
+<path class="dots" d="M527.12 289H625.28"/>
+<text class="row end" x="1032" y="290">Practice, feedback, independent thinking</text>
+<text class="row accent" x="418" y="312">AI:</text>
+<path class="dots" d="M457.68 311H526.08"/>
+<text class="row end" x="1032" y="312">Explicit rules, independent checks, human judgment</text>
+<text class="heading" x="418" y="348">Technologies</text>
+<path class="rule" d="M530.84 343H1032"/>
+<text class="row accent" x="418" y="372">Languages:</text>
+<path class="dots" d="M527.12 371H555.84"/>
+<text class="row end" x="1032" y="372">JavaScript, TypeScript, Go, Rust, Python, Swift</text>
+<text class="row accent" x="418" y="394">Platforms:</text>
+<path class="dots" d="M527.12 393H635.2"/>
+<text class="row end" x="1032" y="394">Node.js, Bun, WebAssembly, Lit, SwiftUI</text>
+<text class="row accent" x="418" y="416">Databases:</text>
+<path class="dots" d="M527.12 415H565.76"/>
+<text class="row end" x="1032" y="416">PostgreSQL, SQLite, MongoDB, ClickHouse, Redis</text>
+<text class="heading" x="418" y="452">GitHub Stats</text>
+<path class="rule" d="M530.84 447H1032"/>
+<text class="row accent" x="418" y="476">Repos:</text>
+<path class="dots" d="M487.44 475H676.24"/>
+<text class="row end" x="706" y="476">63</text>
+<text class="row accent" x="744" y="476">Stars:</text>
+<path class="dots" d="M813.44 475H992.32"/>
+<text class="row end" x="1032" y="476">550</text>
+<text class="row accent" x="418" y="498">Commits:</text>
+<path class="dots" d="M507.28 497H636.56"/>
+<text class="row end" x="706" y="498">26,731</text>
+<text class="row accent" x="744" y="498">Followers:</text>
+<path class="dots" d="M853.12 497H992.32"/>
+<text class="row end" x="1032" y="498">633</text>
+<text class="row accent" x="418" y="520">Contributed:</text>
+<path class="dots" d="M546.96 519H676.24"/>
+<text class="row end" x="706" y="520">46</text>
+<text class="row accent" x="744" y="520">Changes:</text>
+<path class="dots" d="M833.28 519H883.2"/>
+<text class="row end" x="1032" y="520">+2.27M / -534K</text>
+<text class="heading" x="418" y="556">Contact</text>
+<path class="rule" d="M487.44 551H1032"/>
+<text class="row accent" x="418" y="580">Website:</text>
+<path class="dots" d="M507.28 579H893.12"/>
+<text class="row end" x="1032" y="580">simonenko.xyz</text>
+<text class="row accent" x="418" y="602">Telegram:</text>
+<path class="dots" d="M517.2 601H922.88"/>
+<text class="row end" x="1032" y="602">@simonenko</text>
+<text class="row accent" x="418" y="624">Email:</text>
+<path class="dots" d="M487.44 623H823.68"/>
+<text class="row end" x="1032" y="624">alexey@simonenko.dev</text>
+<text class="art" x="28" y="76">                                 `</text>
+<text class="art" x="28" y="86">                         -~~==""''````</text>
+<text class="art" x="28" y="96">                 ` `  "===jj=*===j====~_`</text>
+<text class="art" x="28" y="106">               -,,,_ _jjj%%SSSjjjjj%jjj==_ `</text>
+<text class="art" x="28" y="116">               `,_==jjSjjSj5S555Sjjj5jjjj=*_</text>
+<text class="art" x="28" y="126">              ,==jj5%SjSSSS%555SSS%j55jjjjL==_</text>
+<text class="art" x="28" y="136">            _=%jjjSSjSj%SS55jSSSSS55jS55jSj%==-</text>
+<text class="art" x="28" y="146">         ,=j%jjSSS%%%%=j%5555SSS5S%555j85jSjjj=`</text>
+<text class="art" x="28" y="156">        ==jjjj55Sj%=="==j555555Sj55j585j85%5jj==,</text>
+<text class="art" x="28" y="166">      `=jjjjj555%%=="=~"%j5555555S555555S5SSSjj=^,</text>
+<text class="art" x="28" y="176">     ==jjjSS5S5%%==""~~""j%555S55S55S555j55SS%jj%`</text>
+<text class="art" x="28" y="186">   `"=j%S5j5585jj="""="="=j%S55SS555j555Sj5S5SSjj=`</text>
+<text class="art" x="28" y="196">   `j55j5858885j===="""""""=%jj5555555SSSSjS55j%j="`</text>
+<text class="art" x="28" y="206">   j5S88S555855%r=="-~--`-~"==%%j55555SS5%5%5SSjj%,"</text>
+<text class="art" x="28" y="216">  =5S888858888%j====__~~~~~""===%jS55SSS5%Sj555%S==-</text>
+<text class="art" x="28" y="226">  \58888885885%==jjj55&amp;Swjj=====jjjjSSj5%S%j5555j=-,</text>
+<text class="art" x="28" y="236">  "858@888888%=jjj%jjjj55Sjjj=jjjS5858555jjj5555jj-`</text>
+<text class="art" x="28" y="246">   88888@8885===jj555gg555Sj===jjjSSjS%SSS=S8S555/=;</text>
+<text class="art" x="28" y="256">   "@5888888=====%jj%5jj5%%%--=jS8885S%j\j=j85555SL_``</text>
+<text class="art" x="28" y="266">    %Ej5888F~--~~~==%%%%%=== `"=j%j55S5Sj="j55855Sjjj===`</text>
+<text class="art" x="28" y="276">     5jF588"-`-`````--~~"""-``"===%%%===""-3j8S85j="""`</text>
+<text class="art" x="28" y="286">    `~%%"%j=-``````,,,-_=~-```-""""""""----SSE3855L__</text>
+<text class="art" x="28" y="296">    \"s=\_==--`~~=~=====```````-~~~--```--~55%88Ejj"`,</text>
+<text class="art" x="28" y="306">    ,j=8@@gE`-~===j=j=/jw&amp;/=~____%==~,,```j/=888jF=="`</text>
+<text class="art" x="28" y="316">     `"?8588-""=jj%%%%==%j5jjS%%==jj==~---=_858%5%=-`</text>
+<text class="art" x="28" y="326">       '""""-"====jjj==j=%%%%j=====%5/=--=sj%8S==</text>
+<text class="art" x="28" y="336">            `===j=jj%SwsSsjjjjj===j=j%=--j=j=j=</text>
+<text class="art" x="28" y="346">             ==jjjjj===/====="=7?\j/=="~jer""-`</text>
+<text class="art" x="28" y="356">             ===jj%j==/j%jjjj==""==j===`</text>
+<text class="art" x="28" y="366">            `=j==j=j=====%%%%=="======"~</text>
+<text class="art" x="28" y="376">             ==j%===j======"-""""===="=`,</text>
+<text class="art" x="28" y="386">            `=jjjjj=jjjjjjj=%===="===~j -</text>
+<text class="art" x="28" y="396">           ``==jjjjjjjjjjjjjjj===j===~E `</text>
+<text class="art" x="28" y="406">            ="jjjjjjjjjSSSSjjj%%===="=F `</text>
+<text class="art" x="28" y="416">            3"=j=jjjjjSjSjSS%%======"j"</text>
+<text class="art" x="28" y="426">           _8=\jjjjjjjjSSSj%j=j=j=="=8`</text>
+<text class="art" x="28" y="436">           j8j=jjjjjjSjjjj%jjjjjj==jSF</text>
+<text class="art" x="28" y="446">           3@E=jjjjjjSSS5jjjjjjjjjjj8"</text>
+<text class="art" x="28" y="456">           888jjjjjjjSSS555jjSjjjjjSF</text>
+<text class="art" x="28" y="466">           88@8j%%jSj5j5SSS555jj===5L_</text>
+<text class="art" x="28" y="476">           j8888j==S%55555555S%j===@E="~-~__==_=__</text>
+<text class="art" x="28" y="486">           `888@8&amp;==%jS%55S55jjjjj88@@@8@@@@@@555j%L_</text>
+<text class="art" x="28" y="496">            "8888@8&amp;jj%j5S5555Sj588888@8@8@8@8555Sj%j=`</text>
+<text class="art" x="28" y="506">             '?588@8888Ej5j555888888@88@8@8@8@E%5%%L===_</text>
+<g transform="translate(0 532)">
+<text class="heading" x="28" y="14">About</text>
+<path class="rule" d="M80.08 9H380"/>
+<text class="list" x="28" y="38">I lead companies as a whole: product,</text>
+<text class="list" x="28" y="56">design, code, marketing and teaching</text>
+<text class="list" x="28" y="74">shape each other. I still write code and</text>
+<text class="list" x="28" y="92">know what a decision costs.</text>
+</g>
+</svg>

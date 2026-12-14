@@ -1,0 +1,53 @@
+{
+  "login": "meritt",
+  "name": "Alexey Simonenko",
+  "about": {
+    "Role": "🦄 Principal Tech Leader @ Web 5.0",
+    "Focus": "Turning strategy into everyday work"
+  },
+  "sections": [
+    {
+      "title": "Approach",
+      "rows": {
+        "Management": "Shared goals, freedom in how to reach them",
+        "Product": "Fewer steps between people and results",
+        "Design": "Clear interfaces, open to everyone",
+        "Engineering": "Simple systems on open standards",
+        "Marketing": "One voice, honest numbers",
+        "Education": "Practice, feedback, independent thinking",
+        "AI": "Explicit rules, independent checks, human judgment"
+      }
+    },
+    {
+      "title": "Technologies",
+      "rows": {
+        "Languages": ["JavaScript", "TypeScript", "Go", "Rust", "Python", "Swift"],
+        "Platforms": ["Node.js", "Bun", "WebAssembly", "Lit", "SwiftUI"],
+        "Databases": ["PostgreSQL", "SQLite", "MongoDB", "ClickHouse", "Redis"]
+      }
+    },
+    {
+      "title": "GitHub Stats",
+      "columns": 2,
+      "rows": {
+        "Repos": "{repos}",
+        "Stars": "{stars}",
+        "Commits": "{commits}",
+        "Followers": "{followers}",
+        "Contributed": "{contributed}",
+        "Changes": "+{added} / -{deleted}"
+      }
+    },
+    {
+      "title": "Contact",
+      "rows": {
+        "Website": "simonenko.xyz",
+        "Telegram": "@simonenko",
+        "Email": "alexey@simonenko.dev"
+      }
+    }
+  ],
+  "aside": {
+    "About": "I lead companies as a whole: product, design, code, marketing and teaching shape each other. I still write code and know what a decision costs."
+  }
+}
