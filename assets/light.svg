@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1060" height="662" viewBox="0 0 1060 662" role="img" aria-labelledby="title description">
 <title id="title">Alexey Simonenko (@meritt)</title>
-<desc id="description">Name: Alexey Simonenko. Role: 🦄 Principal Tech Leader @ Web 5.0. Focus: Turning strategy into everyday work. Management: Shared goals, freedom in how to reach them. Product: Fewer steps between people and results. Design: Clear interfaces, open to everyone. Engineering: Simple systems on open standards. Marketing: One voice, honest numbers. Education: Practice, feedback, independent thinking. AI: Explicit rules, independent checks, human judgment. Languages: JavaScript, TypeScript, Go, Rust, Python, Swift. Platforms: Node.js, Bun, WebAssembly, Lit, SwiftUI. Databases: PostgreSQL, SQLite, MongoDB, ClickHouse, Redis. Repos: 63. Stars: 550. Commits: 29,007. Followers: 632. Contributed: 46. Changes: +2.28M / -534K. Website: simonenko.xyz. Telegram: @simonenko. Email: alexey@simonenko.dev. About: I lead companies as a whole: product, design, code, marketing and teaching shape each other. I still write code and know what a decision costs.</desc>
+<desc id="description">Name: Alexey Simonenko. Role: 🦄 Principal Tech Leader @ Web 5.0. Focus: Turning strategy into everyday work. Management: Shared goals, freedom in how to reach them. Product: Fewer steps between people and results. Design: Clear interfaces, open to everyone. Engineering: Simple systems on open standards. Marketing: One voice, honest numbers. Education: Practice, feedback, independent thinking. AI: Explicit rules, independent checks, human judgment. Languages: JavaScript, TypeScript, Go, Rust, Python, Swift. Platforms: Node.js, Bun, WebAssembly, Lit, SwiftUI. Databases: PostgreSQL, SQLite, MongoDB, ClickHouse, Redis. Repos: 63. Stars: 550. Commits: 29,127. Followers: 632. Contributed: 46. Changes: +2.28M / -534K. Website: simonenko.xyz. Telegram: @simonenko. Email: alexey@simonenko.dev. About: I lead companies as a whole: product, design, code, marketing and teaching shape each other. I still write code and know what a decision costs.</desc>
 <style>
 text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; white-space: pre; fill: #343331 }
 .art { font-size: 10px; font-weight: 700 }
@@ -70,7 +70,7 @@ text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; wh
 <text class="row end" x="1032" y="476">550</text>
 <text class="row accent" x="418" y="498">Commits:</text>
 <path class="dots" d="M507.28 497H636.56"/>
-<text class="row end" x="706" y="498">29,007</text>
+<text class="row end" x="706" y="498">29,127</text>
 <text class="row accent" x="744" y="498">Followers:</text>
 <path class="dots" d="M853.12 497H992.32"/>
 <text class="row end" x="1032" y="498">632</text>
